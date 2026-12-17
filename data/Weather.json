@@ -290,14 +290,14 @@
   "Sinnamon_Windy": {
     "DefName": "Sinnamon_Windy",
     "Label": "whirlwind",
-    "Description": "Wind is increasing the wind turbine output.\n\n<i><color=#66E0E4FF>More Ritual Rewards</color></i>",
+    "Description": "Wind is increasing the wind turbine output.",
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": true,
+    "Enabled": false,
     "ModSource": "More Ritual Rewards",
-    "modactive": false,
-    "Version": 1
+    "modactive": true,
+    "Version": 2
   },
   "VPEH_Bloodstorm": {
     "DefName": "VPEH_Bloodstorm",
@@ -404,6 +404,42 @@
     "EventCap": 3,
     "Enabled": false,
     "ModSource": "Vanilla Gravship Expanded - Chapter 1",
+    "modactive": true,
+    "Version": 2
+  },
+  "PC_ThinAtmosphereDust": {
+    "DefName": "PC_ThinAtmosphereDust",
+    "Label": "thin-atmosphere dust",
+    "Description": "Fine dust suspended in a very thin atmosphere. It carries no rain or lightning.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Planetary Cataclysms",
+    "modactive": true,
+    "Version": 2
+  },
+  "PC_DrySnow": {
+    "DefName": "PC_DrySnow",
+    "Label": "dry snow",
+    "Description": "Sparse ice crystals fall through air too thin to support ordinary snowfall.",
+    "BaseCost": 200,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Planetary Cataclysms",
+    "modactive": true,
+    "Version": 2
+  },
+  "PC_SublimationMist": {
+    "DefName": "PC_SublimationMist",
+    "Label": "sublimation mist",
+    "Description": "A low haze of sublimating surface ice in a severely depleted atmosphere.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Planetary Cataclysms",
     "modactive": true,
     "Version": 2
   }

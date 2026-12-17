@@ -672,7 +672,13 @@
     "Label": "raid",
     "CommandDescription": "Call a hostile raid on the colony",
     "ExcludeFromPricelist": false,
-    "AllowedRaidTypes": [],
+    "AllowedRaidTypes": [
+      "standard",
+      "drop",
+      "dropedge",
+      "mech",
+      "mechcluster"
+    ],
     "AllowedRaidStrategies": [],
     "DefaultLootBoxSize": 1,
     "MinLootBoxSize": 1,

@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-11-24T18:33:09.0546744Z",
-  "totalActiveMods": 377,
+  "exportedAt": "2026-12-17T05:46:09.3129266Z",
+  "totalActiveMods": 434,
   "mods": [
     {
       "author": "dickmosi",
@@ -18,7 +18,7 @@
       "author": "Captolamia",
       "name": "[CAP] Rimworld Interactive Chat Service",
       "steamId": "3603078790",
-      "version": "1.57.0"
+      "version": "1.58.0"
     },
     {
       "author": "Crimson",
@@ -81,12 +81,6 @@
       "version": null
     },
     {
-      "author": "Chicken Plucker",
-      "name": "[RH2] Faction: V.O.I.D.",
-      "steamId": "2883208829",
-      "version": null
-    },
-    {
       "author": "seobongzu",
       "name": "[sbz] EPOE Retexture",
       "steamId": "2616058883",
@@ -135,10 +129,10 @@
       "version": null
     },
     {
-      "author": "1trickPwnyta",
-      "name": "1trickPwnyta's Anomaly Patch",
-      "steamId": "3242000764",
-      "version": "1.5.1"
+      "author": "DevDesigner",
+      "name": "ↁ Thrumkin Xenotype",
+      "steamId": "2580023528",
+      "version": "1.0"
     },
     {
       "author": "1trickPwnyta",
@@ -150,7 +144,7 @@
       "author": "RE6AL",
       "name": "Absolute Legends: Hair",
       "steamId": "2195744587",
-      "version": "26.01.14"
+      "version": "26.11.25"
     },
     {
       "author": "Andreas Pardeike",
@@ -291,10 +285,16 @@
       "version": null
     },
     {
+      "author": "Sovereign,  Elseud",
+      "name": "Beliar Xenotype",
+      "steamId": "3237072670",
+      "version": null
+    },
+    {
       "author": "Groovy",
       "name": "Belt Extractors - VFE Factory Patch",
       "steamId": "3694555789",
-      "version": "1.1"
+      "version": "1.2"
     },
     {
       "author": "Fraser Hitchen",
@@ -354,6 +354,30 @@
       "author": "Maal",
       "name": "Better Trees: More Djeeshka Like Textures",
       "steamId": "3543705507",
+      "version": null
+    },
+    {
+      "author": "RedMattis",
+      "name": "Big and Small - Framework",
+      "steamId": "2925432336",
+      "version": "3.0.0.0"
+    },
+    {
+      "author": "RedMattis",
+      "name": "Big and Small - Genes & More",
+      "steamId": "2920751126",
+      "version": null
+    },
+    {
+      "author": "RedMattis",
+      "name": "Big and Small - Heaven and Hell",
+      "steamId": "3170117364",
+      "version": null
+    },
+    {
+      "author": "RedMattis",
+      "name": "Big and Small - More Xenotypes",
+      "steamId": "3218636337",
       "version": null
     },
     {
@@ -423,6 +447,12 @@
       "version": null
     },
     {
+      "author": "Sideria",
+      "name": "Body Soft Physics",
+      "steamId": "3850963449",
+      "version": null
+    },
+    {
       "author": "Leo39994",
       "name": "Butchery Work Scales With Body Size",
       "steamId": "3809027243",
@@ -489,6 +519,12 @@
       "version": null
     },
     {
+      "author": "GoryMoon",
+      "name": "CloseAll",
+      "steamId": "2018479759",
+      "version": "1.8"
+    },
+    {
       "author": "CrashM",
       "name": "CM Color Coded Mood Bar [1.1+]",
       "steamId": "2006605356",
@@ -513,6 +549,12 @@
       "version": null
     },
     {
+      "author": "cryptiklemur",
+      "name": "Concord",
+      "steamId": "3758333473",
+      "version": null
+    },
+    {
       "author": "Ludeon Studios",
       "name": "Core",
       "steamId": null,
@@ -523,6 +565,12 @@
       "name": "Corpse info",
       "steamId": "2913588675",
       "version": null
+    },
+    {
+      "author": "HoloceneHorror",
+      "name": "Create a Xenotype",
+      "steamId": "3852106012",
+      "version": "1.1.2"
     },
     {
       "author": "Canon",
@@ -561,15 +609,63 @@
       "version": null
     },
     {
+      "author": "DetVisor",
+      "name": "Det's Xenotypes - Avaloi",
+      "steamId": "3199692643",
+      "version": null
+    },
+    {
+      "author": "DetVisor",
+      "name": "Det's Xenotypes - Boglegs",
+      "steamId": "3146564944",
+      "version": null
+    },
+    {
+      "author": "DetVisor",
+      "name": "Det's Xenotypes - Brawnum",
+      "steamId": "3429572581",
+      "version": null
+    },
+    {
+      "author": "DetVisor",
+      "name": "Det's Xenotypes - Buzzers",
+      "steamId": "3545293786",
+      "version": null
+    },
+    {
+      "author": "DetVisor",
+      "name": "Det's Xenotypes - Half-foot",
+      "steamId": "3530817307",
+      "version": null
+    },
+    {
+      "author": "DetVisor, Feldoh",
+      "name": "Det's Xenotypes - Stoneborn",
+      "steamId": "2888722722",
+      "version": null
+    },
+    {
+      "author": "DetVisor",
+      "name": "Det's Xenotypes - Venators",
+      "steamId": "3140248688",
+      "version": null
+    },
+    {
       "author": "Pyrce",
       "name": "Dire Raids (Continued)",
       "steamId": "3259909708",
-      "version": "1.7.0"
+      "version": "1.7.2"
     },
     {
       "author": "Linnun",
       "name": "Dismiss Beggars",
       "steamId": "3779519901",
+      "version": null
+    },
+    {
+      "author": "dracoix",
+      "name": "Door Mat",
+      "steamId": "1505423207",
       "version": null
     },
     {
@@ -582,7 +678,7 @@
       "author": "telardo",
       "name": "DragSelect",
       "steamId": "2599942235",
-      "version": "1.7.0.1"
+      "version": "1.7.0.2"
     },
     {
       "author": "rabiosus",
@@ -601,6 +697,12 @@
       "name": "Dress for the Weather (Continued)",
       "steamId": "3607724833",
       "version": "1.7.0"
+    },
+    {
+      "author": "Cordax",
+      "name": "Drill that asteroid! - VFE Factory Patch",
+      "steamId": "3850701769",
+      "version": null
     },
     {
       "author": "Meme Goddess",
@@ -633,10 +735,16 @@
       "version": null
     },
     {
+      "author": "rabiosus",
+      "name": "Emergency Force Field",
+      "steamId": "3856635872",
+      "version": null
+    },
+    {
       "author": "Jongsh",
       "name": "Endless Horizon",
       "steamId": "3842486043",
-      "version": "1.0.0.4"
+      "version": "1.0.1.3"
     },
     {
       "author": "IcyCheeseCake",
@@ -648,6 +756,18 @@
       "author": "Nina.Goblin",
       "name": "Enhanced Vat Learning",
       "steamId": "3551263267",
+      "version": null
+    },
+    {
+      "author": "DetVisor",
+      "name": "Epochs - Incense",
+      "steamId": "3072579620",
+      "version": null
+    },
+    {
+      "author": "DetVisor",
+      "name": "Epochs - Pottery",
+      "steamId": "3092351095",
       "version": null
     },
     {
@@ -687,6 +807,18 @@
       "version": null
     },
     {
+      "author": "SirVan",
+      "name": "Famine Food",
+      "steamId": "3574094064",
+      "version": null
+    },
+    {
+      "author": "FEB",
+      "name": "FEB's Biopunk Livestock",
+      "steamId": "3556058978",
+      "version": null
+    },
+    {
       "author": "Aelanna",
       "name": "Fists Aren't Made of Steel",
       "steamId": "2845980214",
@@ -699,16 +831,16 @@
       "version": "11"
     },
     {
-      "author": "astryl",
-      "name": "Flourish - Combat Animations",
-      "steamId": "3793154978",
-      "version": "2.1.5"
-    },
-    {
       "author": "Dyrewulfe",
       "name": "Food Poisoning Stack Fix (Continued)",
       "steamId": "2843483188",
       "version": "1.7.0"
+    },
+    {
+      "author": "seeki",
+      "name": "Forced Rearmament",
+      "steamId": "3232549170",
+      "version": "2.5.1.1"
     },
     {
       "author": "m00nl1ght",
@@ -729,10 +861,22 @@
       "version": null
     },
     {
+      "author": "Sovereign",
+      "name": "Goliann Xenotype",
+      "steamId": "3541961078",
+      "version": null
+    },
+    {
       "author": "bluebird",
       "name": "Goodwill Preview",
       "steamId": "3695225114",
       "version": "0.0.6"
+    },
+    {
+      "author": "Si-Cafe",
+      "name": "Graphic Chair Overhaul 2",
+      "steamId": "2982680251",
+      "version": null
     },
     {
       "author": "Kilo",
@@ -759,6 +903,12 @@
       "version": "1.1.0"
     },
     {
+      "author": "Paul Freeman",
+      "name": "GroundClear",
+      "steamId": "2013560306",
+      "version": null
+    },
+    {
       "author": "Neronix17",
       "name": "Hair Extensions",
       "steamId": "2295386535",
@@ -780,7 +930,7 @@
       "author": "Andreas Pardeike",
       "name": "Harmony",
       "steamId": "2009463077",
-      "version": "3.0.4.0"
+      "version": "3.0.5.0"
     },
     {
       "author": "lordfelix",
@@ -813,6 +963,12 @@
       "version": null
     },
     {
+      "author": "Sovereign,  Elseud,  DetVisor,  Sandwish,  Alite",
+      "name": "Highborn Xenotype",
+      "steamId": "3380776687",
+      "version": null
+    },
+    {
       "author": "Happycam",
       "name": "HiTech Research Bench Retexture",
       "steamId": "3136109297",
@@ -831,9 +987,9 @@
       "version": null
     },
     {
-      "author": "valzietine",
-      "name": "I Am Mother",
-      "steamId": "3840681140",
+      "author": "erdelf",
+      "name": "Humanoid Alien Races",
+      "steamId": "839005762",
       "version": null
     },
     {
@@ -861,6 +1017,12 @@
       "version": null
     },
     {
+      "author": "CryptikLemur",
+      "name": "Interstellar Framework",
+      "steamId": null,
+      "version": null
+    },
+    {
       "author": "Zaljerem",
       "name": "Ion Weaponry (Continued)",
       "steamId": "3532877485",
@@ -885,10 +1047,28 @@
       "version": "1.7.0"
     },
     {
+      "author": "Sovereign",
+      "name": "Kabouter Xenotype",
+      "steamId": "3792986331",
+      "version": null
+    },
+    {
       "author": "keyz182",
       "name": "Keyz' Allow Utilities",
       "steamId": "3524716849",
       "version": "1.8.0"
+    },
+    {
+      "author": "Sovereign,  DetVisor,  Elseud,  Visandar",
+      "name": "Korg Xenotype",
+      "steamId": "3793104547",
+      "version": null
+    },
+    {
+      "author": "siiftun1857",
+      "name": "Launch into empty space",
+      "steamId": "3532333408",
+      "version": null
     },
     {
       "author": "Yyobov",
@@ -915,6 +1095,12 @@
       "version": null
     },
     {
+      "author": "Black Phoenix",
+      "name": "Location Matters",
+      "steamId": "3840582600",
+      "version": null
+    },
+    {
       "author": "Happycam",
       "name": "Long Range Mineral Scanner Retexture",
       "steamId": "3339757768",
@@ -931,6 +1117,12 @@
       "name": "LWM's Deep Storage",
       "steamId": "3532608331",
       "version": null
+    },
+    {
+      "author": "ElTwoFour",
+      "name": "Mantodeans Continued",
+      "steamId": "2856039567",
+      "version": "1.7.0.0000"
     },
     {
       "author": "m00nl1ght",
@@ -978,7 +1170,7 @@
       "author": "Happycam",
       "name": "Mechanoid Cluster Retexture",
       "steamId": "3523231836",
-      "version": null
+      "version": "1.0.1"
     },
     {
       "author": "Spino,  Sarg",
@@ -1008,12 +1200,18 @@
       "author": "Haplo",
       "name": "Misc. Training",
       "steamId": "717575199",
-      "version": "1.7.3"
+      "version": "1.7.5"
     },
     {
       "author": "Serek512",
       "name": "Misc. Training Medieval Retexture",
       "steamId": "3271602770",
+      "version": null
+    },
+    {
+      "author": "EgotisticalElf",
+      "name": "MiscRobots WorkTab support",
+      "steamId": "2271338001",
       "version": null
     },
     {
@@ -1032,18 +1230,12 @@
       "author": "11Bullets",
       "name": "More Birds - Birds Beyond",
       "steamId": "3807606852",
-      "version": "1.0"
+      "version": "1.1"
     },
     {
       "author": "11Bullets",
       "name": "More Birds - Doves",
       "steamId": "3557967460",
-      "version": "1.0"
-    },
-    {
-      "author": "11Bullets",
-      "name": "More Birds - Songbirds",
-      "steamId": "3555975161",
       "version": "1.0"
     },
     {
@@ -1083,6 +1275,18 @@
       "version": "1.3"
     },
     {
+      "author": "sirrandoo",
+      "name": "More Pause Events",
+      "steamId": "1874708724",
+      "version": null
+    },
+    {
+      "author": "Sinnamon",
+      "name": "More Ritual Rewards",
+      "steamId": "2582489076",
+      "version": null
+    },
+    {
       "author": "Toastyman",
       "name": "More Ritual Seats",
       "steamId": "3411913071",
@@ -1092,6 +1296,12 @@
       "author": "Arkymn",
       "name": "More Trait Slots",
       "steamId": "3639215530",
+      "version": null
+    },
+    {
+      "author": "CupofCoffee",
+      "name": "More Vanilla Impids",
+      "steamId": "3855433114",
       "version": null
     },
     {
@@ -1110,7 +1320,7 @@
       "author": "Veterano",
       "name": "Mythic Ages: Megafauna Bestiary",
       "steamId": "3537788184",
-      "version": "1.1.7"
+      "version": "1.1.8"
     },
     {
       "author": "OELS",
@@ -1119,9 +1329,21 @@
       "version": null
     },
     {
+      "author": "Sovereign, Elseud, DetVisor, Visandar, Alite",
+      "name": "Nephilim Xenotype Reborn",
+      "steamId": "3542508261",
+      "version": null
+    },
+    {
       "author": "Andromeda",
       "name": "Nice Bill Tab",
       "steamId": "3520130671",
+      "version": null
+    },
+    {
+      "author": "HICON",
+      "name": "Nice Bill Tab - Expansion",
+      "steamId": "3721023311",
       "version": null
     },
     {
@@ -1197,6 +1419,12 @@
       "version": null
     },
     {
+      "author": "DetVisor",
+      "name": "Odyssey Additions",
+      "steamId": "3844977589",
+      "version": null
+    },
+    {
       "author": "Neronix17",
       "name": "Outland - More Floors",
       "steamId": "2873199953",
@@ -1233,6 +1461,12 @@
       "version": "1.0.4"
     },
     {
+      "author": "xenomorphchyma",
+      "name": "Planetary Cataclysms",
+      "steamId": "3794266591",
+      "version": "1.9.36"
+    },
+    {
       "author": "Scherub",
       "name": "Planning Extended",
       "steamId": "2877392159",
@@ -1263,10 +1497,22 @@
       "version": null
     },
     {
+      "author": "Mlie",
+      "name": "Prisoners Should Fear Turrets",
+      "steamId": "2602436826",
+      "version": "1.7.0"
+    },
+    {
       "author": "iamrespawn",
       "name": "Prosthetic No Missing Body Parts (Continued)",
       "steamId": "2739055353",
       "version": "1.7.0"
+    },
+    {
+      "author": "astryl",
+      "name": "Psycasts²",
+      "steamId": "3761869362",
+      "version": "1.3.5"
     },
     {
       "author": "Pumpkinlass",
@@ -1293,6 +1539,12 @@
       "version": "1.7.0.0"
     },
     {
+      "author": "The White Crayon (Updated for 1.1 by Ogliss)",
+      "name": "Quarry",
+      "steamId": "2007576583",
+      "version": null
+    },
+    {
       "author": "SLIM",
       "name": "Quartermaster",
       "steamId": "3737474260",
@@ -1302,13 +1554,13 @@
       "author": "Lexif",
       "name": "Raycast Lighting",
       "steamId": "3828893328",
-      "version": "0.14.1"
+      "version": "0.14.5"
     },
     {
       "author": "YAYO",
       "name": "Real Faction Guest (Continued)",
       "steamId": "2886929245",
-      "version": "1.7.0"
+      "version": "1.7.1"
     },
     {
       "author": "mr.teterew",
@@ -1333,6 +1585,12 @@
       "name": "Reel's Turret Pipeline",
       "steamId": "3424132769",
       "version": null
+    },
+    {
+      "author": "frbyyy",
+      "name": "Remember Me?",
+      "steamId": "3825534021",
+      "version": "1.2.0"
     },
     {
       "author": "Proxyer",
@@ -1383,9 +1641,27 @@
       "version": null
     },
     {
+      "author": "Laurence-042",
+      "name": "RimExodus Framework",
+      "steamId": "3830299150",
+      "version": "1.1.0"
+    },
+    {
+      "author": "Laurence-042",
+      "name": "RimExodus: Delta-V [ALPHA]",
+      "steamId": "3844207954",
+      "version": "0.2.1"
+    },
+    {
       "author": "Jaxe",
       "name": "RimHUD",
       "steamId": "1508850027",
+      "version": null
+    },
+    {
+      "author": "RimWorks",
+      "name": "RimLogging",
+      "steamId": null,
       "version": null
     },
     {
@@ -1551,6 +1827,12 @@
       "version": null
     },
     {
+      "author": "ODs",
+      "name": "Simple Doors",
+      "steamId": "3767304373",
+      "version": null
+    },
+    {
       "author": "Nishe",
       "name": "Simple Immersion - VBE Coffees and Teas",
       "steamId": "3681298244",
@@ -1701,6 +1983,12 @@
       "version": null
     },
     {
+      "author": "SilkCircuit",
+      "name": "Teleportation Trap (Continued)",
+      "steamId": "3583155120",
+      "version": "1.7.0"
+    },
+    {
       "author": "Generic Anime Girl,  catdoghorse",
       "name": "The Vanity Project - Beards",
       "steamId": "3143138787",
@@ -1713,9 +2001,33 @@
       "version": "1.0.0"
     },
     {
+      "author": "Smash Phil",
+      "name": "Trade Ships Drop Spot",
+      "steamId": "1969732297",
+      "version": null
+    },
+    {
+      "author": "AUTOMATIC",
+      "name": "Trader ships",
+      "steamId": "2046222331",
+      "version": null
+    },
+    {
+      "author": "MrKociak",
+      "name": "Trader Ships Retexture",
+      "steamId": "3546078602",
+      "version": null
+    },
+    {
       "author": "Superniquito",
       "name": "Trait and Backstory Icons",
       "steamId": "2873494547",
+      "version": null
+    },
+    {
+      "author": "Velc",
+      "name": "Trap Disable",
+      "steamId": "1542019602",
       "version": null
     },
     {
@@ -1797,6 +2109,18 @@
       "version": null
     },
     {
+      "author": "Ushanka",
+      "name": "Ushankas Luciferium Expansion",
+      "steamId": "3227008885",
+      "version": null
+    },
+    {
+      "author": "SirVan",
+      "name": "Van's Ogrok Xenotype",
+      "steamId": "3852093405",
+      "version": null
+    },
+    {
       "author": "SirVan",
       "name": "Van's Retexture : Hemogen Vials ",
       "steamId": "3453224032",
@@ -1810,8 +2134,26 @@
     },
     {
       "author": "SirVan",
+      "name": "Van's Retexture : Misc. Training",
+      "steamId": "2848956469",
+      "version": null
+    },
+    {
+      "author": "SirVan",
       "name": "Van's Retexture : Organ jars",
       "steamId": "3541295970",
+      "version": null
+    },
+    {
+      "author": "SirVan",
+      "name": "Van's Retexture : Quarry",
+      "steamId": "3145950235",
+      "version": null
+    },
+    {
+      "author": "SirVan",
+      "name": "Van's Retexture : Steel",
+      "steamId": "2955560866",
       "version": null
     },
     {
@@ -2103,12 +2445,6 @@
       "version": null
     },
     {
-      "author": "Oskar Potocki,  Alestria",
-      "name": "Vanilla Plants Expanded - Succulents",
-      "steamId": "2198652536",
-      "version": null
-    },
-    {
       "author": "erdelf,  Oskar Potocki,  legodude17,  Taranchuk,  xrushha,  Sarg Bjornson,  Sir Van,  Reann Shepard",
       "name": "Vanilla Psycasts Expanded",
       "steamId": "2842502659",
@@ -2196,13 +2532,7 @@
       "author": "totobrother",
       "name": "Various Space Ship Chunk (Continued)",
       "steamId": "2014616487",
-      "version": "1.7.0"
-    },
-    {
-      "author": "PlayIgel,  Alastair,  Kayedon,  SalmonToastie,  Xrushha",
-      "name": "VFME - Caravan Packs!",
-      "steamId": "2255432128",
-      "version": null
+      "version": "1.7.1"
     },
     {
       "author": "Andreas Pardeike",
@@ -2215,6 +2545,12 @@
       "name": "VV - New Harvest: Flowers",
       "steamId": "3623012591",
       "version": "4.0"
+    },
+    {
+      "author": "SirRandoo",
+      "name": "Where's My Bed?",
+      "steamId": "1919873778",
+      "version": null
     },
     {
       "author": "Inglix",
@@ -2251,6 +2587,12 @@
       "name": "Won hair_women ",
       "steamId": "1886150617",
       "version": null
+    },
+    {
+      "author": "Fluffy,  Jia,  Zzyxzz",
+      "name": "Work Tab Reworked",
+      "steamId": "3832870688",
+      "version": "1.7.0"
     },
     {
       "author": "YAYO",
